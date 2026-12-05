@@ -146,6 +146,10 @@ The Verify Gate is passed when:
 * Test evidence has been documented.
 * The QA Engineer recommends progression to the Release phase.
 
+### Independence Rule (mandatory)
+
+Verify-phase verification **must be performed in a fresh session** — a new AI session containing no implementation context from the Develop work that produced the code (Product Owner decision 2026-12-05; WI-011). The verifier session is recorded in the Verify gate record's `verifier_session` field. A session that both implemented and verified the work cannot pass this gate; if separation is impossible, the gate is **marginal** and requires an explicit Product Owner decision before proceeding.
+
 ---
 
 # Next Phase

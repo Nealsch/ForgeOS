@@ -89,6 +89,15 @@ These documents define the standard operating model for the ForgeOS Software Dev
 | `06-Operate` | Operate, monitor and support the deployed solution.                                                     |
 | `07-Improve` | Evaluate outcomes, capture lessons learned and prepare the next development iteration.                  |
 
+## Quality Gate Records
+
+A phase transition is only valid when a **Quality Gate Record** exists for the outgoing phase (WI-011, Product Owner decision 2026-12-05).
+
+* Records live in the project at `work/gates/` — one file per gate review, named `<NN>-<phase>--<slug>.md`.
+* Format: `Framework/07-Templates/04-Quality/Quality-Gate-Record-template.md` — gate, Work Item(s), date, status, lane, verifier session, criteria-to-evidence table, waivers, and a completed Product Owner approval line.
+* The latest `status: passed` record per phase is authoritative. The AI Program Manager creates or updates records **only after explicit Product Owner approval**.
+* Compliance is verified mechanically by `ForgeOS Project/Scripts/forge-gate.py` (WI-012), which also generates the project's PROJECT-STATE State Block from these records. **No record, no transition** — a gate described in prose alone is not passed.
+
 ---
 
 # Immutable Framework Knowledge
