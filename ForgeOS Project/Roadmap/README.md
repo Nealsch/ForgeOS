@@ -22,9 +22,9 @@ The roadmap communicates **where ForgeOS is going**. It is the forward-looking c
 
 # Current State
 
-**ForgeOS v1.0.1** is the current release. It was released on **2026-07-18** as a backwards-compatible patch (cleanup, referential-integrity fixes, Cline skill installer).
+**ForgeOS v2.0.0** is the current release (2026-12-05). It is a **Major** release: the framework's enforcement became evidentiary — Quality Gate Records, the `forge-gate.py` fail-loud verifier, the PROJECT-STATE State Block, and the Lite Lane (risks/rewards statement and Product Owner approval recorded in the release notes). It also carries the full adoption/tooling layer built since v1.0.1 (ADR-009 binding model, Work Item intake, Collaboration Orchestration docs, 66-skill catalogue, OWASP standards set, onboarding canonical structure).
 
-At v1.0.0 the framework was declared feature-complete and internally consistent. The Product Owner has confirmed that **no new functionality is planned**; v1.0.1 is a patch and does not change that posture.
+Direction following adoption evidence (2026-12-05 review): enforcement tooling, adoption fidelity, and per-project drift normalisation are the active focus areas. Forward candidate work lives in `ForgeOS Project/Backlog/`.
 
 ---
 
@@ -63,7 +63,8 @@ The roadmap does **not** replace the backlog. It prioritises and schedules selec
 | Version | Date | Status | Notes |
 | --- | --- | --- | --- |
 | 1.0.0 | 2026-07-18 | Released | [Release Notes](../Release%20Notes/1.0.0.md) · [Release Record](../../Framework/03-Governance/Version/Releases/1.0.0.md) |
-| 1.0.1 | 2026-07-18 | **Current** | [Release Notes](../Release%20Notes/1.0.1.md) · [Release Record](../../Framework/03-Governance/Version/Releases/1.0.1.md) |
+| 1.0.1 | 2026-07-18 | Released | [Release Notes](../Release%20Notes/1.0.1.md) · [Release Record](../../Framework/03-Governance/Version/Releases/1.0.1.md) |
+| 2.0.0 | 2026-12-05 | **Current** | [Release Notes](../Release%20Notes/2.0.0.md) · [Release Record](../../Framework/03-Governance/Version/Releases/2.0.0.md) |
 
 ---
 

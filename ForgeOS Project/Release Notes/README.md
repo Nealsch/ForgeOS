@@ -53,6 +53,7 @@ Future releases follow the same pattern: `1.1.0.md`, `1.2.0.md`, `2.0.0.md`, etc
 | ------- | ---------- | -------- | ----- |
 | 1.0.0   | 2026-07-18 | `v1.0.0` | [1.0.0.md](1.0.0.md) — Initial stable release of the ForgeOS Framework. |
 | 1.0.1   | 2026-07-18 | `v1.0.1` | [1.0.1.md](1.0.1.md) — Patch: cleanup, referential integrity, Cline skill installer. |
+| 2.0.0   | 2026-12-05 | `v2.0.0` | [2.0.0.md](2.0.0.md) — **Major**: evidentiary Quality Gates (records + `forge-gate.py`), Lite Lane, Verify Independence Rule; full adoption/tooling layer since v1.0.1. |
 
 ---
 
