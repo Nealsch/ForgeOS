@@ -145,17 +145,22 @@ def lite_waivers(records):
 
 
 def declared_phase(state_text):
-    """Extract the declared SDLC phase from PROJECT-STATE narrative."""
-    patterns = [
-        r"\|\s*SDLC Phase\s*\|\s*([^|]+)\|",
-        r"\*\*SDLC Phase:?\*\*\s*(.+)",
-        r"\*\*Phase:?\*\*\s*(.+)",
-    ]
-    for pat in patterns:
-        m = re.search(pat, state_text, re.MULTILINE)
+    """Extract the declared SDLC phase — narrative declaration wins over the State Block."""
+    block_match = re.search(re.escape(STATES_BEGIN) + r".*?" + re.escape(STATES_END) + r" -->",
+                            state_text, re.DOTALL)
+    outside, block_value = state_text, None
+    if block_match:
+        outside = state_text.replace(block_match.group(0), "", 1)
+        m = re.search(r"\|\s*SDLC Phase\s*\|\s*([^|]+)\|", block_match.group(0))
+        if m:
+            block_value = m.group(1).strip().strip("*_ ")
+    for pat in (r"\*\*SDLC Phase:?\*\*\s*(.+)",
+                r"\*\*Phase:?\*\*\s*(.+)",
+                r"\|\s*SDLC Phase\s*\|\s*([^|]+)\|"):
+        m = re.search(pat, outside, re.MULTILINE)
         if m:
             return m.group(1).strip().strip("*_ ")
-    return None
+    return block_value
 
 
 def phase_vocabulary_ok(value):
@@ -378,6 +383,10 @@ def check_project(project, max_lite_files):
         idx = max(CANONICAL_PHASES.index(p) for p in passed)
         current = CANONICAL_PHASES[idx + 1] if idx + 1 < len(CANONICAL_PHASES) \
             else "Improve (iteration complete — loop back to Specify)"
+    elif phase_value and phase_vocabulary_ok(phase_value):
+        # narrative declares a canonical phase (e.g. a continuous-delivery project
+        # under a legacy exemption with no retroactive gate records)
+        current = phase_value
     else:
         current = "Specify (no gates recorded)"
 
