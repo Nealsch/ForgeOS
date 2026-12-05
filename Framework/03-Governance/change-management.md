@@ -124,6 +124,23 @@ Approval of a breaking architectural change requires the relevant ADR to be acce
 
 ---
 
+## Lite Lane
+
+Small changes follow a **minimal recorded path** instead of the full SDLC phase sequence (WI-013, Product Owner decision 2026-12-05). The Lite Lane is a *standard path*, not an exception.
+
+**Entry conditions — all must hold:**
+
+* Single Work Item.
+* ≤ 10 files changed.
+* No API/contract/schema change; no security-surface change; no new dependencies; no architectural decision required.
+* Automated tests exist and pass for the touched behaviour.
+
+**Required gates:** Verify + Release only, recorded at `work/gates/` as normal gate records with `lane: lite` front matter and a one-line justification. Specify, Design and Develop are covered by the waiver.
+
+**Marginal rule ("no surprises for the owner"):** a *marginal* candidate (e.g. 8–12 files, a small contract touch, or any judgement call) is **escalated to the Product Owner** before work proceeds — never resolved silently. `forge-gate.py` flags mechanical marginality with exit code 2; the AI Program Manager asks.
+
+---
+
 ## Exceptions
 
 A Product Owner may approve an exception to this process. Exceptions are:
