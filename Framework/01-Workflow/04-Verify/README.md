@@ -52,6 +52,7 @@ The QA Engineer may utilise ForgeOS Skills including:
 * `Forge-Test-Planning`
 * `Forge-Security-Surface-Review`
 * `Forge-Code-Review`
+* `Forge-Code-Audit`
 * `Forge-Debugging`
 
 Skills required by this phase that are not yet in the catalogue (Test Execution and Reporting, Defect Management, Regression Testing, Performance Testing, Release Readiness Assessment) are tracked in the ForgeOS Project backlog (see WI-001).

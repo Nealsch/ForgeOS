@@ -16,8 +16,9 @@ Skills in this category establish, verify, and protect software quality througho
 | [Forge-Defect-Management](Forge-Defect-Management/SKILL.md) | Records, triages, tracks, and verifies defects from discovery to verified closure. |
 | [Forge-Performance-Engineering](Forge-Performance-Engineering/SKILL.md) | Establishes, tests, and improves performance against explicit objectives. |
 | [Forge-Technical-Debt-Assessment](Forge-Technical-Debt-Assessment/SKILL.md) | Identifies and assesses accumulated technical debt and its quality impact. |
+| [Forge-Code-Audit](Forge-Code-Audit/SKILL.md) | Independently audits an existing codebase and produces an evidence-based findings register plus a standalone implementation brief for a separate coding agent — read-only, never implements. |
 | [Forge-Release-Readiness-Assessment](Forge-Release-Readiness-Assessment/SKILL.md) | Consolidates quality evidence into an evidence-based verdict for the Verify-to-Release gate. |
 
 ## Relationship To The SDLC
 
-Quality skills are primary for the **Verify** phase, and contribute to **Design** (strategy), **Develop** (test authoring, performance engineering, regression protection), and the **Verify-to-Release gate** (release readiness assessment).
+Quality skills are primary for the **Verify** phase, and contribute to **Design** (strategy), **Develop** (test authoring, performance engineering, regression protection), the **Verify-to-Release gate** (release readiness assessment), and **Improve** (whole-codebase audits and delta re-audits via Forge-Code-Audit).
